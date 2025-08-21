@@ -1270,7 +1270,7 @@
             min-width: 250px;
           }
 
-          .client-search-form {
+          .initial-search-form {
             width: 70%;
             min-width: 350px;
           }
@@ -1280,8 +1280,9 @@
             min-width: 350px;
           }
 
-          .chat-search-form {
+          .bottom-search-container {
             width: 70%;
+            min-width: 350px;
           }
 
           .chat-history-container {
