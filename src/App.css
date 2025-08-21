@@ -762,7 +762,7 @@
           min-width: 400px;
           z-index: 1000;
           background: transparent;
-          animation: slideUpFadeIn 0.8s ease-out;
+          animation: morphFromSmall 1.2s ease-out;
         }
 
         .bottom-search-wrapper {
