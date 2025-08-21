@@ -913,7 +913,7 @@
         }
 
         .initial-search-container.vanish-down {
-          transform: translate(-50%, 100vh);
+          transform: translate(-50%, 50vh) scale(0.3);
           opacity: 0;
         }
 
