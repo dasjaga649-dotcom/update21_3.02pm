@@ -1323,7 +1323,12 @@
             padding: 0.875rem;
           }
 
-          .client-search-form {
+          .initial-search-form {
+            width: 90%;
+            min-width: 280px;
+          }
+
+          .bottom-search-container {
             width: 90%;
             min-width: 280px;
           }
