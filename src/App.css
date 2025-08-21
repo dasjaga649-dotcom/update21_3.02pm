@@ -908,7 +908,7 @@
 
         .chat-search-form {
           width: 50%;
-          max-width: 800px;
+          max-width: none;
           min-width: 400px;
         }
 
