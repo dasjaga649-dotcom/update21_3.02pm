@@ -916,7 +916,7 @@
           max-width: 56rem;
           padding-left: 1rem;
           padding-right: 1rem;
-          transition: transform 1.2s ease-in-out, opacity 1.2s ease-in-out;
+          transition: transform 1.4s ease-in-out, opacity 1.4s ease-in-out;
           z-index: 1000;
           background: transparent;
           visibility: visible;
