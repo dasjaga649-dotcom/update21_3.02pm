@@ -773,7 +773,7 @@
           opacity: 0;
         }
 
-        .search-container-wrapper {
+        .initial-search-wrapper {
           display: flex;
           justify-content: center;
           width: 100%;
