@@ -769,11 +769,16 @@
         }
 
         .search-input-container.moved {
+          position: fixed;
           top: auto;
-          bottom: 1rem;
-          left: 50%;
-          transform: translate(-50%, 0);
-          padding-bottom: 1rem;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          transform: none;
+          padding: 1rem;
+          background: rgba(255, 255, 255, 0.95);
+          backdrop-filter: blur(10px);
+          border-top: 1px solid #e5e7eb;
         }
 
         .search-container-wrapper {
