@@ -163,17 +163,21 @@ function App() {
       setIsSearching(true);
       setIsTransitioning(true);
 
-      // Start animations: slide away content and move search bar
+      // Start animations: slide away content and move search bar down
       setTimeout(() => {
         setSearchBarMoved(true);
         setIsSearching(false);
-      }, 300);
+      }, 500);
 
-      // Complete transition and show chat
+      // Start chat transition - small search bar disappears, new one grows
       setTimeout(() => {
         setChatStarted(true);
+      }, 800);
+
+      // Complete all transitions
+      setTimeout(() => {
         setIsTransitioning(false);
-      }, 1200);
+      }, 1400);
 
       // Add user message after transition
       setTimeout(() => {
@@ -186,7 +190,7 @@ function App() {
         setMessages(prev => [...prev, userMessage]);
         setInputValue('');
         handleBotResponse(messageText);
-      }, 1500);
+      }, 1600);
 
       return;
     }
@@ -469,7 +473,7 @@ function App() {
                   <span>Clear Chat</span>
                 </button>
               </div>
-            )}
+              )}
             </div>
           </form>
         </div>
