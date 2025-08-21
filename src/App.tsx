@@ -469,7 +469,7 @@ function App() {
                   <span>Clear Chat</span>
                 </button>
               </div>
-            )}
+              )}
             </div>
           </form>
         </div>
