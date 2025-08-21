@@ -1142,6 +1142,11 @@
             min-width: 350px;
           }
 
+          .search-form {
+            width: 70%;
+            max-width: 800px;
+          }
+
           .chat-search-form {
             width: 70%;
           }
@@ -1222,6 +1227,12 @@
             padding-right: 0.5rem;
           }
 
+          .search-form {
+            width: 90%;
+            max-width: 800px;
+            min-width: 280px;
+          }
+
           .chat-search-form {
             width: 90%;
             min-width: 280px;
@@ -1270,6 +1281,12 @@
 
           .chat-history-container {
             width: 95%;
+          }
+
+          .search-form {
+            width: 95%;
+            max-width: 800px;
+            min-width: 250px;
           }
 
           .chat-search-form {
