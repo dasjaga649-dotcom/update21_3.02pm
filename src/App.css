@@ -769,26 +769,30 @@
         }
 
         .search-input-container.moved {
+          position: fixed;
           top: auto;
-          bottom: 1rem;
-          left: 50%;
-          transform: translate(-50%, 0);
-          padding-bottom: 1rem;
+          bottom: 0;
+          left: 0;
+          right: 0;
+          transform: none;
+          padding: 1rem;
+          background: rgba(255, 255, 255, 0.95);
+          backdrop-filter: blur(10px);
+          border-top: 1px solid #e5e7eb;
         }
 
         .search-container-wrapper {
           display: flex;
           justify-content: center;
           width: 100%;
-          background: rgba(255, 255, 255, 0.8);
-          backdrop-filter: blur(8px);
-          border-radius: 2.5rem;
-          padding: 0.5rem;
+          background: transparent;
+          border-radius: 0;
+          padding: 0;
         }
 
         .search-form {
           width: 50%;
-          max-width: 600px;
+          max-width: 800px;
           min-width: 400px;
         }
 
@@ -803,9 +807,8 @@
           padding: 0.875rem 4.5rem 0.875rem 1.25rem;
           border: 2px solid #e5e7eb;
           border-radius: 2rem;
-          background: rgba(255, 255, 255, 0.95) !important;
-          backdrop-filter: blur(10px);
-          box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+          background: white !important;
+          box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
           font-size: 0.875rem;
           color: #1f2937;
           transition: all 0.3s ease-in-out;
@@ -1139,6 +1142,11 @@
             min-width: 350px;
           }
 
+          .search-form {
+            width: 70%;
+            max-width: 800px;
+          }
+
           .chat-search-form {
             width: 70%;
           }
@@ -1219,6 +1227,12 @@
             padding-right: 0.5rem;
           }
 
+          .search-form {
+            width: 90%;
+            max-width: 800px;
+            min-width: 280px;
+          }
+
           .chat-search-form {
             width: 90%;
             min-width: 280px;
@@ -1267,6 +1281,12 @@
 
           .chat-history-container {
             width: 95%;
+          }
+
+          .search-form {
+            width: 95%;
+            max-width: 800px;
+            min-width: 250px;
           }
 
           .chat-search-form {
