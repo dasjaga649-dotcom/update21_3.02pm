@@ -751,6 +751,150 @@
           }
         }
 
+        /* Bottom Search Container - Fixed at bottom with 50% width */
+        .bottom-search-container {
+          position: fixed;
+          bottom: 1rem;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 50%;
+          max-width: none;
+          min-width: 400px;
+          z-index: 1000;
+          background: transparent;
+          animation: slideUpFadeIn 0.8s ease-out;
+        }
+
+        .bottom-search-wrapper {
+          display: flex;
+          justify-content: center;
+          width: 100%;
+          background: rgba(255, 255, 255, 0.95);
+          backdrop-filter: blur(10px);
+          border-radius: 2.5rem;
+          padding: 0.5rem;
+          box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+          border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .bottom-search-form {
+          width: 100%;
+        }
+
+        .bottom-search-input-wrapper {
+          position: relative;
+          display: flex;
+          align-items: center;
+        }
+
+        .bottom-search-input {
+          width: 100%;
+          padding: 0.875rem 4.5rem 0.875rem 1.25rem;
+          border: 2px solid #e5e7eb;
+          border-radius: 2rem;
+          background: rgba(255, 255, 255, 0.98) !important;
+          backdrop-filter: blur(10px);
+          box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+          font-size: 0.875rem;
+          color: #1f2937;
+          transition: all 0.3s ease-in-out;
+          outline: none;
+        }
+
+        .bottom-search-input:focus {
+          border-color: #2563eb;
+          box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .bottom-search-input::placeholder {
+          color: #9ca3af;
+        }
+
+        .bottom-search-input.searching {
+          background: #f9fafb;
+          cursor: not-allowed;
+        }
+
+        .bottom-menu-button {
+          position: absolute;
+          right: 3rem;
+          top: 50%;
+          transform: translateY(-50%);
+          background: none;
+          border: none;
+          color: #6b7280;
+          cursor: pointer;
+          transition: color 0.2s ease-in-out;
+          padding: 0.25rem;
+          outline: none;
+        }
+
+        .bottom-menu-button:hover,
+        .bottom-menu-button:focus,
+        .bottom-menu-button:active {
+          outline: none;
+          color: #374151;
+          background: none;
+        }
+
+        .bottom-send-button {
+          position: absolute;
+          right: 0.375rem;
+          top: 50%;
+          transform: translateY(-50%);
+          background: #2563eb;
+          color: white;
+          border: none;
+          width: 2rem;
+          height: 2rem;
+          border-radius: 50%;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          cursor: pointer;
+          transition: all 0.2s ease-in-out;
+        }
+
+        .bottom-send-button:hover:not(:disabled) {
+          background: #1d4ed8;
+          transform: translateY(-50%) scale(1.1);
+        }
+
+        .bottom-send-button:disabled {
+          background: #9ca3af;
+          cursor: not-allowed;
+          transform: translateY(-50%);
+        }
+
+        .bottom-send-button.searching {
+          background: #6b7280;
+        }
+
+        .bottom-menu-dropdown {
+          position: absolute;
+          bottom: 100%;
+          right: 2rem;
+          margin-bottom: 0.5rem;
+          background: white;
+          border: 1px solid #e5e7eb;
+          border-radius: 0.75rem;
+          box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+          padding: 0.5rem;
+          min-width: 140px;
+          backdrop-filter: blur(10px);
+        }
+
+        @keyframes slideUpFadeIn {
+          0% {
+            transform: translateX(-50%) translateY(100%);
+            opacity: 0;
+          }
+          100% {
+            transform: translateX(-50%) translateY(0);
+            opacity: 1;
+          }
+        }
+
         /* Initial Search Container - Vanishes Down */
         .initial-search-container {
           position: fixed;
