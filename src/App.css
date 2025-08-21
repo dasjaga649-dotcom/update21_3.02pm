@@ -928,9 +928,9 @@
         }
 
         .initial-search-form {
-          width: 50%;
-          max-width: none;
-          min-width: 400px;
+          width: 30%;
+          max-width: 400px;
+          min-width: 300px;
         }
 
         .initial-search-input-wrapper {
